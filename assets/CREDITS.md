@@ -1,5 +1,7 @@
 # Media credits
 
-The portrait is from Xiaopeng Lin’s personal collection. The videos and figures illustrate the research credited on the homepage. FreeDex and Ego360 materials are credited to DeepCybo and the respective project teams. The ClearSight and MTGNet comparisons use the input and output panels from the papers.
+The portrait is from Xiaopeng Lin’s personal collection. The videos and figures illustrate the research credited on the homepage. FreeDex and Ego360 materials are credited to DeepCybo and the respective project teams. The Ego360 and FreeDex demos preserve the complete source videos and original audio in web encodings. Human-as-Humanoid uses the original teaser. Each video poster is a lossless copy of the first decoded frame, including the black opening frame of FreeDex. The DexFrontier overview is Figure 1 from the paper. The ClearSight and MTGNet comparisons use the input and output panels from the papers.
 
 The site code license does not grant rights to the portrait, CV, videos or research figures. Inter and Newsreader are distributed under their respective SIL Open Font Licenses, included in this directory.
+
+The travel maps use [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) data at 1:50m scale. The dot patterns derive from [land](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/), [countries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/) and [states and provinces](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-1-states-provinces/). The markers indicate regions, not exact itineraries.
