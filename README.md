@@ -8,7 +8,11 @@ I study how robots learn dexterous skills from human demonstrations. My research
 
 Open `index.html` locally. To preview with a local server, run `python3 -m http.server 8192 --bind 127.0.0.1` from the project directory and open `http://127.0.0.1:8192`. No build, CDN or analytics service is required.
 
-The homepage includes English and Chinese text, five research demos, a panoramic dataset figure and two interactive image comparisons. Edit the profile and individual research entries in `index.html`, the layout in `styles.css` and the interactions in `site.js`.
+The homepage includes English and Chinese text, five video demos, Figure 1 from DexFrontier, two interactive image comparisons and a travel map. Edit the profile and individual research entries in `index.html`, the layout in `styles.css` and the interactions in `site.js`.
+
+## Travel map
+
+The world view highlights China, the United States, Japan and South Korea, with a separate marker for Hawaii. The China view highlights 13 provincial-level regions. Select a place name to locate it on the map. The buttons in `index.html` position labels as percentages of each map’s width and height. The highlighted areas are part of the two local SVGs. The site does not request a visitor’s location.
 
 ## Credits
 

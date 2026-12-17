@@ -25,6 +25,8 @@
     label(one('.filters'), 'Filter research', '筛选成果');
     label(one('.cv'), 'Bilingual CV (PDF)', '中英文简历（PDF）');
     one('.author__avatar img').alt = zh() ? '傍晚海边的林晓鹏' : 'Xiaopeng Lin by the sea at dusk';
+    one('#map-world').alt = zh() ? '旅行足迹，点亮中国、美国、日本、韩国，标出夏威夷' : 'Places visited in China, the United States including Hawaii, Japan and South Korea';
+    one('#map-china').alt = zh() ? '中国旅行足迹，点亮 13 个省级地区' : 'Travel across 13 provincial-level regions of China';
     for (const article of works) {
       const name = one('h3 strong', article).innerText;
       const link = one('.media-link', article);
@@ -113,10 +115,15 @@
     else if (article.dataset.media === 'image') {
       const photo = new Image();
       photo.alt = caption; photo.src = src;
+      const fullSize = document.createElement('a');
+      fullSize.href = src; fullSize.target = '_blank'; fullSize.rel = 'noopener';
+      fullSize.className = 'full-size';
+      fullSize.textContent = zh() ? '打开原图 ↗' : 'Full resolution ↗';
+      one('#caption').append(' ', fullSize);
       stage.append(photo);
     } else {
       player = document.createElement('video');
-      player.controls = true; player.playsInline = true; player.muted = true;
+      player.controls = true; player.playsInline = true;
       player.poster = one('img',article).src;
       player.src = src; player.setAttribute('aria-label', caption);
       stage.append(player);
@@ -143,6 +150,39 @@
       if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) dialog.close();
     });
   }
+  const mapButtons = all('.map-switch button');
+  const places = all('.places button');
+  const marker = one('.locator');
+  const map = one('.travel-map');
+  function locate(place) {
+    places.forEach(button => button.setAttribute('aria-pressed', String(button === place)));
+    marker.style.left = place.dataset.x + '%';
+    marker.style.top = place.dataset.y + '%';
+    marker.classList.toggle('near-left', Number(place.dataset.x) < 15);
+    const y = Number(place.dataset.y);
+    marker.classList.toggle('label-below', y < 30 || y >= 73 || Number(place.dataset.x) < 15);
+    const name = one('.place-name', marker);
+    name.replaceChildren(...all('span', place).map(span => span.cloneNode(true)));
+  }
+  function switchMap(button) {
+    const region = button.dataset.map;
+    for (const tab of mapButtons) {
+      const active = tab === button;
+      tab.setAttribute('aria-pressed', String(active));
+      one('#places-' + tab.dataset.map).hidden = !active;
+      one('#map-' + tab.dataset.map).hidden = !active;
+    }
+    one('.hawaii', map).hidden = region !== 'world';
+    locate(one('#places-' + region + ' [data-default]'));
+    follow();
+  }
+  mapButtons.forEach(button => button.addEventListener('click', () => switchMap(button)));
+  for (const place of places) {
+    place.addEventListener('click', () => locate(place));
+    place.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') locate(place); });
+    place.addEventListener('focus', () => locate(place));
+  }
+  switchMap(mapButtons[0]);
   let initial = 'en';
   try { if (localStorage.getItem('xl-language') === 'zh') initial = 'zh'; } catch {}
   root.classList.remove('no-js');
