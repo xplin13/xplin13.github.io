@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xiaopeng Lin, PhD candidate at HKUST (Guangzhou). Research on robot learning from human demonstrations, dexterous teleoperation and event-based vision.">
+  <meta name="theme-color" content="#fcfbf8">
+  <meta name="referrer" content="no-referrer">
+  <title>Xiaopeng Lin 林晓鹏 · Robot Learning &amp; Vision</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="assets/newsreader.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.8"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5.5 11v5c3 3.7 10 3.7 13 0v-5M22 10v6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.6 11.6 0 0 0 8.33 23.3c.58.1.8-.25.8-.57v-2.24c-3.24.7-3.92-1.36-3.92-1.36-.53-1.34-1.3-1.69-1.3-1.69-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.2a11.1 11.1 0 0 1 5.83 0c2.23-1.52 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08a4.5 4.5 0 0 1 1.2 3.13c0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16l-.01 3.21c0 .32.21.68.8.57A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.5 4c0-1.3 1-1.8 2.2-1.1l12 7.7c1.1.7 1.1 2.1 0 2.8l-12 7.7C7.5 21.8 6.5 21.3 6.5 20z"/></symbol>
+    <symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.4 12h19.2"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><path d="M2 5h13M8 2v3m4 0c-1 6-5.1 10.5-10 13m2-10c1.9 3.5 4.2 5.7 7 7.2M12 22l5-13 5 13m-8.4-4h6.8"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M10 4v16M14 4v16m-8-5-3-3 3-3m12 0 3 3-3 3"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="4.3"/></symbol>
+  </svg>
+  <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="zh">跳至正文</span></a>
+  <!-- Static adaptation of the Academic Pages masthead, author profile and archive. -->
+  <header class="masthead">
+    <div class="masthead__inner-wrap wrap">
+      <a class="signature" href="#about" aria-label="Xiaopeng Lin"><img src="mark.svg" alt="" width="55" height="40"></a>
+      <nav id="site-nav" aria-label="Main">
+        <ul class="visible-links">
+          <li class="masthead__menu-item"><a href="#about" aria-current="location"><span lang="en">About</span><span lang="zh">关于我</span></a></li>
+          <li class="masthead__menu-item"><a href="#research"><span lang="en">Research</span><span lang="zh">研究成果</span></a></li>
+          <li class="masthead__menu-item"><a href="#experience"><span lang="en">Experience</span><span lang="zh">个人经历</span></a></li>
+          <li class="masthead__menu-item"><a href="#service"><span lang="en">Service</span><span lang="zh">学术服务</span></a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button type="button" id="language" class="action" aria-label="切换为中文"><svg><use href="#i-globe"/></svg><span lang="en">中文</span><span lang="zh">EN</span></button>
+        <a class="cv action" href="Xiaopeng-Lin-CV.pdf" target="_blank" rel="noopener"><span lang="en">CV</span><span lang="zh">简历</span><svg><use href="#i-external"/></svg></a>
+        <button type="button" id="menu" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section id="about" class="profile" itemscope itemtype="https://schema.org/Person">
+      <div class="author__content">
+        <h1 class="author__name" itemprop="name">Xiaopeng Lin <small itemprop="alternateName">林晓鹏</small></h1>
+        <div class="author__bio" itemprop="description">
+          <div lang="en">
+            <p>I’m a PhD candidate at <a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">HKUST (Guangzhou)</a>, advised by Prof. Bojun&nbsp;Cheng, and a research intern at <strong>DeepCybo</strong>.</p>
+            <p>I study how robots can learn dexterous skills by watching people. I use first-person video and event cameras to capture human motion, train robot policies and build systems for wearable-free teleoperation.</p>
+          </div>
+          <div lang="zh">
+            <p>我是林晓鹏，<a href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener">香港科技大学（广州）</a>微电子学博士生，师从程伯骏教授。目前在<strong>深度机智 DeepCybo</strong> 从事具身智能研究。</p>
+            <p>我研究如何让机器人通过观察人类学会灵巧操作。我用第一视角视频和事件相机捕捉人的动作，将日常示范转化为机器人训练数据，并开发无需穿戴设备的遥操作系统。</p>
+          </div>
+        </div>
+        <ul class="author__urls social-icons">
+          <li><a href="mailto:xlin746@connect.hkust-gz.edu.cn" itemprop="email"><svg><use href="#i-mail"/></svg><span lang="en">Email</span><span lang="zh">邮箱</span></a></li>
+          <li><a href="https://scholar.google.com/citations?user=OJQQj8MAAAAJ" target="_blank" rel="noopener" itemprop="sameAs"><svg><use href="#i-scholar"/></svg><span lang="en">Google Scholar</span><span lang="zh">谷歌学术</span></a></li>
+          <li><a href="https://github.com/xplin13" target="_blank" rel="noopener" itemprop="sameAs"><svg><use href="#i-github"/></svg>GitHub</a></li>
+        </ul>
+      </div>
+      <div class="author__avatar">
+        <img src="assets/xiaopeng-lin.webp" alt="Xiaopeng Lin by the sea at dusk" width="1680" height="1260" fetchpriority="high" itemprop="image">
+      </div>
+    </section>
+    <section id="research" class="archive" aria-labelledby="research-title">
+      <div class="section-heading">
+        <h2 id="research-title" class="page__title"><span lang="en">Selected work</span><span lang="zh">代表成果</span></h2>
+        <div class="filters" role="group" aria-label="Filter research">
+          <button data-kind="all" aria-pressed="true"><span lang="en">All</span><span lang="zh">全部</span></button>
+          <button data-kind="paper" aria-pressed="false"><span lang="en">Papers</span><span lang="zh">论文</span></button>
+          <button data-kind="project" aria-pressed="false"><span lang="en">Projects</span><span lang="zh">项目</span></button>
+        </div>
+      </div>
+      <div id="works">
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="physbrain" data-media="video">
+          <a class="archive__item-teaser video" href="assets/physbrain.mp4" aria-label="PhysBrain · video"><img loading="lazy" src="assets/physbrain.webp" width="760" height="428" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:18</time></a>
+          <div class="details">
+            <div class="meta">AAAI 2027 <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>PhysBrain</strong> <span class="dash">—</span> Human Egocentric Data as a Bridge from Vision Language Models to Physical Intelligence</h3>
+            <p class="authors"><strong>Xiaopeng Lin</strong><sup>*</sup>, Shijie Lian<sup>*</sup>, Bin Yu<sup>*</sup>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">We pretrained a vision–language model on 3 million question–answer pairs from first-person videos. With this model, GR00T’s success rate on SimplerEnv rose from 56.3% to 64.1%.</span><span lang="zh">从第一视角操作视频构建约 300 万组物理交互问答，用于预训练视觉语言模型。在相同训练设置下，GR00T 在 SimplerEnv 上的成功率从 56.3% 提升至 64.1%。</span></p>
+            <div class="resources"><a class="action" href="https://arxiv.org/abs/2512.16793" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" href="https://xplin13.github.io/physbrain_web/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-world"/></svg><span lang="en">Project</span><span lang="zh">项目主页</span></a><a class="action media-link" href="assets/physbrain.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">First-person demonstrations from homes, factories and labs form the E2E-3M training corpus.</span><span lang="zh">来自家庭、工厂和实验室的第一视角操作示范构成了 E2E-3M 语料库。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="evubody" data-media="video">
+          <a class="archive__item-teaser video" href="assets/evubody.mp4" aria-label="EvUBody · video"><img loading="lazy" src="assets/evubody.webp" width="760" height="428" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:10</time></a>
+          <div class="details">
+            <div class="meta">ICLR 2027</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>EvUBody</strong> <span class="dash">—</span> Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction</h3>
+            <p class="authors"><strong>Xiaopeng Lin</strong>, Aobotao Dai, Ruoqi Yang, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">We reconstruct 3D upper-body and hand motion from sparse RGB frames and events. The trajectories enable dexterous teleoperation of a high-DoF wheeled upper-body robot.</span><span lang="zh">融合稀疏 RGB 帧与事件流，联合重建上半身和双手的三维运动。利用重建的运动轨迹，可遥操作半身轮式高自由度机器人完成灵巧操作。</span></p>
+            <div class="resources"><a class="action media-link" href="assets/evubody.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">One of 2,436 manipulation sequences. Clockwise from the upper left are the RGB video, event stream, skeleton overlay and reconstructed joints.</span><span lang="zh">2,436 段操作序列中的一个样例。左上为 RGB 视频，右上为事件流，左下为关节轨迹，右下为骨架叠加效果。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="humanoid" data-media="video">
+          <a class="archive__item-teaser video" href="assets/humanoid.mp4" aria-label="Human-as-Humanoid · video"><img loading="lazy" src="assets/humanoid.webp" width="760" height="428" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:15</time></a>
+          <div class="details">
+            <div class="meta">arXiv 2026 <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>Human-as-Humanoid</strong> <span class="dash">—</span> Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments</h3>
+            <p class="authors"><strong>Xiaopeng Lin</strong><sup>*</sup>, Ruoqi Yang<sup>*</sup>, Shijie Lian<sup>*</sup>, Zhaolong Shen<sup>*</sup>, Bin Yu<sup>*</sup>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">We converted 1,500 hours of paired first- and third-person video into 60-DoF robot trajectories to pretrain the action expert. We adapted the policy to four real-world tasks using only human demonstrations.</span><span lang="zh">将 1,500 小时配对的第一、第三视角人类视频转为 60 自由度伪机器人动作轨迹，预训练 VLA 动作头。四项真机任务只需人类示范即可完成适配。</span></p>
+            <div class="resources"><a class="action" href="https://arxiv.org/abs/2606.32009" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" href="https://deepcybo-physai.github.io/HumanAsHumanoid/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-world"/></svg><span lang="en">Project</span><span lang="zh">项目主页</span></a><a class="action media-link" href="assets/humanoid.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">Two synchronized views of the same robot performing tasks learned from human demonstrations.</span><span lang="zh">从机器人第一视角和外部视角同步观察真机执行任务。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="freedex" data-media="video">
+          <a class="archive__item-teaser video" href="assets/freedex.mp4" aria-label="FreeDex · video"><img loading="lazy" src="assets/freedex.webp" width="760" height="428" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:12</time></a>
+          <div class="details">
+            <div class="meta">DeepCybo <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>FreeDex</strong> <span class="dash">—</span> <span lang="en">Wearable-free teleoperation with a single event camera</span><span lang="zh">单目事件相机驱动的无穿戴遥操作</span></h3>
+            
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">I led the development of a wearable-free system that tracks the upper body and both hands with one high-speed event camera. Its ultra-low latency lets an operator pick up a pill with tweezers in real time.</span><span lang="zh">主导研发基于单目高速事件相机的无穿戴遥操作系统，捕捉上半身和双手动作。以极低延迟驱动 60 自由度人形机器人，实时完成用镊子夹取药片等精细操作。</span></p>
+            <div class="resources"><a class="action press" href="https://h.xinhuaxmt.com/vh512/share/13399709?docid=13399709&amp;newstype=1001&amp;d=1352951&amp;channel=weixin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-external"/></svg><span lang="en">Xinhua coverage</span><span lang="zh">新华社客户端报道</span></a><a class="action media-link" href="assets/freedex.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">A teleoperator guides a robot hand to pick up a pill and place it in a test tube. The footage is shown at 2× speed.</span><span lang="zh">操作者遥控机器人用镊子夹起药片，放入试管。演示视频为 2 倍速。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="ego360" data-media="image">
+          <a class="archive__item-teaser image" href="assets/ego360.webp" aria-label="Ego360 · image"><img loading="lazy" src="assets/ego360.webp" width="2200" height="1080" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">DeepCybo <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>Ego360</strong> <span class="dash">—</span> A Panoramic View of Human Experience for Physical Intelligence</h3>
+            
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">I led the collection of 10,000 hours of 360° video from over 1,000 participants. The dataset aligns narrated steps and hand–object interactions with body motion, camera trajectories and reconstructed scenes.</span><span lang="zh">主导构建覆盖逾 1,000 名参与者、10,000 小时的第一视角全景示范数据集，将口述步骤、手物交互与三维人体运动、相机轨迹及重建场景对齐。</span></p>
+            <div class="resources"><a class="action media-link" href="assets/ego360.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">One continuous Ego360 recording links hand movements at the stove and refrigerator with the route between them.</span><span lang="zh">同一段 Ego360 记录将灶台和冰箱前的手部操作与两处之间的移动轨迹对齐。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="dexfrontier" data-media="video">
+          <a class="archive__item-teaser video" href="assets/dexfrontier.mp4" aria-label="DexFrontier · video"><img loading="lazy" src="assets/dexfrontier.webp" width="760" height="428" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:11</time></a>
+          <div class="details">
+            <div class="meta"><span lang="en">Under review</span><span lang="zh">在审稿件</span> <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>DexFrontier</strong> <span class="dash">—</span> An Extensible Benchmark for Generalization in Upper-Body Dexterous Manipulation</h3>
+            
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">We paired single-camera teleoperation with simulated scenes reconstructed from video. The benchmark contains 2.2 million observation–action pairs and tests transfer to new objects and scenes.</span><span lang="zh">结合单目 RGB 遥操作和视频驱动的场景重建，在仿真中采集 220 万组观测与动作对，评估机器人在未见物体和场景上的零样本迁移与少样本适配。</span></p>
+            <div class="resources"><a class="action media-link" href="assets/dexfrontier.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">A simulated rollout from the robot’s point of view, with the hand manipulating an object on the table.</span><span lang="zh">机器人第一视角下的仿真测试，展示灵巧手对桌面物体的操作。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="clearsight" data-media="compare">
+          <a class="archive__item-teaser compare" href="assets/clearsight-result.webp" aria-label="ClearSight · compare"><img loading="lazy" src="assets/clearsight-result.webp" alt=""><img loading="lazy" src="assets/clearsight-input.webp" alt="" class="input"><b class="compare"><svg aria-hidden="true"><use href="#i-compare"/></svg></b></a>
+          <div class="details">
+            <div class="meta">ICCV 2025</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>ClearSight</strong> <span class="dash">—</span> Human Vision-Inspired Solutions for Event-Based Motion Deblurring</h3>
+            <p class="authors"><strong>Xiaopeng Lin</strong><sup>*</sup>, Yulong Huang<sup>*</sup>, Hongwei Ren, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">We combined motion cues from events with details from RGB images to sharpen fast-moving objects. ClearSight reached 37.04 dB PSNR on GoPro, 0.59 dB above STCNet.</span><span lang="zh">在模糊区域融合事件流的运动线索与 RGB 纹理，恢复快速运动物体的细节。在 GoPro 上达到 37.04 dB PSNR，较 STCNet 提升 0.59 dB。</span></p>
+            <div class="resources"><a class="action" href="https://openaccess.thecvf.com/content/ICCV2025/html/Lin_ClearSight_Human_Vision-Inspired_Solutions_for_Event-Based_Motion_Deblurring_ICCV_2025_paper.html" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action media-link" href="assets/clearsight-result.webp"><svg aria-hidden="true"><use href="#i-compare"/></svg><span lang="en">Compare</span><span lang="zh">对比效果</span></a></div>
+            <div hidden class="caption"><span lang="en">Drag the divider to compare the blurred input on the left with the restored image on the right. Look at the lettering on the truck.</span><span lang="zh">拖动分隔线，比较左侧模糊输入和右侧复原结果。可重点观察车身文字。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="mtgnet" data-media="compare">
+          <a class="archive__item-teaser compare" href="assets/mtgnet-result.webp" aria-label="MTGNet · compare"><img loading="lazy" src="assets/mtgnet-result.webp" alt=""><img loading="lazy" src="assets/mtgnet-input.webp" alt="" class="input"><b class="compare"><svg aria-hidden="true"><use href="#i-compare"/></svg></b></a>
+          <div class="details">
+            <div class="meta">IEEE TCSVT 2026</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>MTGNet</strong> <span class="dash">—</span> Event-Based Motion Deblurring via Multi-Temporal Granularity Fusion</h3>
+            <p class="authors"><strong>Xiaopeng Lin</strong>, Hongwei Ren, Yulong Huang, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">We combined event voxels with precisely timed point clouds to recover detail during fast motion. MTGNet reached 27.04 dB PSNR on HS-ERGB, improving on GEM by 0.82 dB.</span><span lang="zh">融合事件体素的空间信息与事件点云的精细时间戳，恢复快速运动中的图像细节。在 HS-ERGB 上达到 27.04 dB PSNR，较 GEM 提升 0.82 dB。</span></p>
+            <div class="resources"><a class="action" href="https://doi.org/10.1109/TCSVT.2026.3665228" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" href="https://github.com/xplin13/MTGNet" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action media-link" href="assets/mtgnet-result.webp"><svg aria-hidden="true"><use href="#i-compare"/></svg><span lang="en">Compare</span><span lang="zh">对比效果</span></a></div>
+            <div hidden class="caption"><span lang="en">Drag the divider to compare the blurred input with the recovered water droplets on HS-ERGB.</span><span lang="zh">拖动分隔线，比较 HS-ERGB 中水滴飞溅时的模糊输入与复原结果。</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="credit"><span lang="en">* Equal contribution</span><span lang="zh">* 共同第一作者</span></p>
+    </section>
+    <section id="experience" class="lower">
+      <h2><span lang="en">Experience</span><span lang="zh">个人经历</span></h2>
+      <div class="history">
+        <h3><span lang="en">Research internships</span><span lang="zh">研究实习</span></h3>
+        <div class="role"><div><h4><span lang="en">DeepCybo</span><span lang="zh">深度机智 DeepCybo</span></h4><p><span lang="en">Embodied AI Research Intern · Project Lead</span><span lang="zh">具身智能算法实习生 · 项目第一负责人</span></p><p><span lang="en">Human demonstrations for action pretraining, 360° data capture and wearable-free robot control.</span><span lang="zh">主导基于人类示范的动作头预训练、全景数据采集和无穿戴机器人遥操作。</span></p></div><time><span lang="en">Apr 2026 – Present</span><span lang="zh">2026.04 至今</span></time></div>
+        <div class="role"><div><h4><span lang="en">Zhongguancun Institute of Artificial Intelligence</span><span lang="zh">中关村人工智能研究院</span></h4><p><span lang="en">Research Intern · Project Lead</span><span lang="zh">具身智能算法实习生 · 项目第一负责人</span></p><p><span lang="en">Vision–language pretraining for robot policies using first-person videos of hand–object interaction.</span><span lang="zh">从第一视角视频提取手物交互信息，为机器人策略预训练视觉语言骨干网络。</span></p></div><time><span lang="en">Jun 2025 – Apr 2026</span><span lang="zh">2025.06 – 2026.04</span></time></div>
+        <h3><span lang="en">Education</span><span lang="zh">教育经历</span></h3>
+        <div class="role"><div><h4><span lang="en">Hong Kong University of Science and Technology (Guangzhou)</span><span lang="zh">香港科技大学（广州）</span></h4><p><span lang="en">PhD in Microelectronics · Advised by Bojun Cheng</span><span lang="zh">微电子学博士 · 导师 程伯骏</span></p></div><time><span lang="en">Aug 2023 – Jan 2027<small>Expected</small></span><span lang="zh">2023.08 – 2027.01（预计）</span></time></div>
+        <div class="role"><div><h4><span lang="en">Xiamen University</span><span lang="zh">厦门大学</span></h4><p><span lang="en">MS in Communication Engineering · Advised by Xinghao Ding and Yue Huang</span><span lang="zh">通信工程硕士 · 导师 丁兴号、黄悦</span></p></div><time><span lang="en">Sep 2020 – Jun 2023</span><span lang="zh">2020.09 – 2023.06</span></time></div>
+        <div class="role"><div><h4><span lang="en">Hohai University</span><span lang="zh">河海大学</span></h4><p><span lang="en">BS in Communication Engineering · Advised by Binhua Tang</span><span lang="zh">通信工程学士 · 导师 汤斌华</span></p></div><time><span lang="en">Sep 2016 – Jun 2020</span><span lang="zh">2016.09 – 2020.06</span></time></div>
+      </div>
+    </section>
+    <section id="service" class="lower">
+      <h2><span lang="en">Academic service</span><span lang="zh">学术服务</span></h2>
+      <div class="service-list">
+        <h3><span lang="en">Conference reviewer</span><span lang="zh">会议审稿人</span></h3>
+        <p>ICCV, ECCV, CVPR, NeurIPS, AAAI, ICML, ICLR, The Web Conference (WWW)</p>
+        <h3><span lang="en">Journal reviewer</span><span lang="zh">期刊审稿人</span></h3>
+        <p>IEEE Transactions on Image Processing (TIP)<br>IEEE Transactions on Multimedia (TMM)</p>
+      </div>
+    </section>
+    <section class="lower personal">
+      <h2><span lang="en">Outside the lab</span><span lang="zh">研究之外</span></h2>
+      <p><svg><use href="#i-camera"/></svg><span lang="en">I enjoy traveling and taking photographs along the way.</span><span lang="zh">我喜欢旅行，也喜欢用相机记录沿途的风景。</span></p>
+    </section>
+  </main>
+  <footer class="page__footer wrap">
+    <p>© 2026 Xiaopeng Lin <span class="sep">·</span> <a href="https://github.com/academicpages/academicpages.github.io" target="_blank" rel="noopener">Academic Pages</a></p>
+    <a href="#about" class="to-top"><span lang="en">Back to top</span><span lang="zh">回到顶部</span><svg><use href="#i-up"/></svg></a>
+  </footer>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><h2 id="viewer-title"></h2><button id="close" aria-label="Close" autofocus><svg><use href="#i-close"/></svg></button></div>
+    <div id="stage"></div>
+    <p id="caption"></p>
+  </dialog>
+</body>
+</html>
