@@ -8,4 +8,4 @@ The travel maps use [Natural Earth](https://www.naturalearthdata.com/about/terms
 
 ## Additional research visuals
 
-The figures are reproduced from the linked papers by Xiaopeng Lin and coauthors. FAPNet uses Figure 4, IntentVLA Figure 4, SECNet Figure 3, EventMamba Figure 3, CLIF Figure 1, LangForce Figure 3, SpikePoint Figure 1 and TwinBrainVLA Figure 4. PhysBrain 1.5 uses Figure 2 of the DeepCybo Team technical report.
+The figures are reproduced from the linked papers by Xiaopeng Lin and coauthors. FAPNet uses Figure 4, IntentVLA Figure 4, SECNet Figure 3, EventMamba Figure 3, CLIF Figure 1, LangForce Figure 3, SpikePoint Figure 1 and TwinBrainVLA Figure 4. PhysBrain 1.5 uses Figure 1 (Embodied Evaluation Leaderboard) of the DeepCybo Team technical report.
