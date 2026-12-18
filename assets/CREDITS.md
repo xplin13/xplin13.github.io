@@ -8,6 +8,4 @@ The travel maps use [Natural Earth](https://www.naturalearthdata.com/about/terms
 
 ## Additional research visuals
 
-The figures are reproduced from the linked papers by Xiaopeng Lin and coauthors. FAPNet uses Figure 4, IntentVLA Figure 1, SECNet Figure 3, EventMamba Figure 3, CLIF Figure 1, LangForce Figure 3, SpikePoint Figure 1 and TwinBrainVLA Figure 4. PhysBrain 1.5 uses Figure 2 of the DeepCybo Team technical report.
-
-The [LangForce real-robot demonstrations](https://github.com/ZGC-EmbodyAI/LangForce/tree/main/assets) and [SECNet pose comparisons](https://github.com/rhwxmx/SECNet_ICML/tree/main/gif) are presented side by side as MP4s from the project teams’ animations.
+The figures are reproduced from the linked papers by Xiaopeng Lin and coauthors. FAPNet uses Figure 4, IntentVLA Figure 4, SECNet Figure 3, EventMamba Figure 3, CLIF Figure 1, LangForce Figure 3, SpikePoint Figure 1 and TwinBrainVLA Figure 4. PhysBrain 1.5 uses Figure 2 of the DeepCybo Team technical report.
