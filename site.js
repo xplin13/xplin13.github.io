@@ -21,7 +21,8 @@
     label(close, 'Close', '关闭');
     label(menu, 'Menu', '菜单');
     label(nav, 'Main', '主导航');
-    label(one('.cv'), 'Bilingual CV (PDF)', '中英文简历（PDF）');
+    label(one('.cv[hreflang="en"]'), 'Download English CV (PDF)', '下载英文简历（PDF）');
+    label(one('.cv[hreflang="zh"]'), 'Download Chinese CV (PDF)', '下载中文简历（PDF）');
     one('.author__avatar img').alt = zh() ? '傍晚海边的林晓鹏' : 'Xiaopeng Lin by the sea at dusk';
     one('#map-world').alt = zh() ? '旅行足迹，点亮中国、美国、日本、韩国，标出夏威夷' : 'Places visited in China, the United States including Hawaii, Japan and South Korea';
     one('#map-china').alt = zh() ? '中国旅行足迹，点亮 13 个省级地区' : 'Travel across 13 provincial-level regions of China';
