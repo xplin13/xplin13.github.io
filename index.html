@@ -37,7 +37,8 @@
       <nav id="site-nav" aria-label="Main">
         <ul class="visible-links">
           <li class="masthead__menu-item"><a href="#about" aria-current="location"><span lang="en">About</span><span lang="zh">关于我</span></a></li>
-          <li class="masthead__menu-item"><a href="#research"><span lang="en">Research</span><span lang="zh">研究成果</span></a></li>
+          <li class="masthead__menu-item"><a href="#research"><span lang="en">Papers</span><span lang="zh">论文</span></a></li>
+          <li class="masthead__menu-item"><a href="#projects"><span lang="en">Projects</span><span lang="zh">项目</span></a></li>
           <li class="masthead__menu-item"><a href="#experience"><span lang="en">Experience</span><span lang="zh">个人经历</span></a></li>
           <li class="masthead__menu-item"><a href="#service"><span lang="en">Service</span><span lang="zh">学术服务</span></a></li>
         </ul>
@@ -75,14 +76,10 @@
     </section>
     <section id="research" class="archive" aria-labelledby="research-title">
       <div class="section-heading">
-        <h2 id="research-title" class="page__title"><span lang="en">Selected work</span><span lang="zh">代表成果</span></h2>
-        <div class="filters" role="group" aria-label="Filter research">
-          <button data-kind="all" aria-pressed="true"><span lang="en">All</span><span lang="zh">全部</span></button>
-          <button data-kind="paper" aria-pressed="false"><span lang="en">Papers</span><span lang="zh">论文</span></button>
-          <button data-kind="project" aria-pressed="false"><span lang="en">Projects</span><span lang="zh">项目</span></button>
-        </div>
+        <h2 id="research-title" class="page__title"><span lang="en">Selected Papers</span><span lang="zh">代表论文</span></h2>
+        <span class="count">14</span>
       </div>
-      <div id="works">
+      <div id="research-items">
         <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="physbrain" data-media="video">
           <a class="archive__item-teaser video" href="assets/physbrain.mp4" aria-label="PhysBrain · video"><img loading="lazy" src="assets/physbrain.webp" width="1152" height="648" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:18</time></a>
           <div class="details">
@@ -114,28 +111,6 @@
             <p class="archive__item-excerpt" itemprop="description"><span lang="en">We converted 1,500 hours of paired first- and third-person video into 60-DoF robot trajectories to pretrain the action expert. We adapted the policy to four real-world tasks using only human demonstrations.</span><span lang="zh">将 1,500 小时配对的第一、第三视角人类视频转为 60 自由度伪机器人动作轨迹，预训练 VLA 动作头。四项真机任务只需人类示范即可完成适配。</span></p>
             <div class="resources"><a class="action" href="https://arxiv.org/abs/2606.32009" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" href="https://deepcybo-physai.github.io/HumanAsHumanoid/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-world"/></svg><span lang="en">Project</span><span lang="zh">项目主页</span></a><a class="action media-link" href="assets/humanoid.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
             <div hidden class="caption"><span lang="en">The full video shows how human motion becomes robot trajectories, then compares tasks learned from human video alone and with a small amount of robot data.</span><span lang="zh">从人类视频重建动作并生成机器人轨迹，展示仅用人类示范和加入少量机器人数据两种设置下的真机表现。</span></div>
-          </div>
-        </article>
-        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="freedex" data-media="video">
-          <a class="archive__item-teaser video" href="assets/freedex.mp4" aria-label="FreeDex · video"><img loading="lazy" src="assets/freedex.webp" width="1280" height="720" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time datetime="PT2M11.12S">2:11</time></a>
-          <div class="details">
-            <div class="meta">DeepCybo <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
-            <h3 class="archive__item-title" itemprop="headline"><strong>FreeDex</strong> <span class="dash">—</span> <span lang="en">Wearable-free teleoperation with a single event camera</span><span lang="zh">单目事件相机驱动的无穿戴遥操作</span></h3>
-            
-            <p class="archive__item-excerpt" itemprop="description"><span lang="en">I led the development of a wearable-free system that tracks the upper body and both hands with one high-speed event camera. Its ultra-low latency lets an operator pick up a pill with tweezers in real time.</span><span lang="zh">主导研发基于单目高速事件相机的无穿戴遥操作系统，捕捉上半身和双手动作。以极低延迟驱动 60 自由度人形机器人，实时完成用镊子夹取药片等精细操作。</span></p>
-            <div class="resources"><a class="action press" href="https://h.xinhuaxmt.com/vh512/share/13399709?docid=13399709&amp;newstype=1001&amp;d=1352951&amp;channel=weixin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-external"/></svg><span lang="en">Xinhua coverage</span><span lang="zh">新华社客户端报道</span></a><a class="action media-link" href="assets/freedex.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
-            <div hidden class="caption"><span lang="en">A single event camera tracks the operator’s hands and upper body as the robot handles lab equipment and arranges flowers.</span><span lang="zh">单目事件相机捕捉操作者的双手和上半身动作，实时驱动机器人操作实验器材、插花。</span></div>
-          </div>
-        </article>
-        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="ego360" data-media="video">
-          <a class="archive__item-teaser video" href="assets/ego360.mp4" aria-label="Ego360 · video"><img loading="lazy" src="assets/ego360.webp" width="1600" height="900" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time datetime="PT1M29.6S">1:29</time></a>
-          <div class="details">
-            <div class="meta">DeepCybo <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
-            <h3 class="archive__item-title" itemprop="headline"><strong>Ego360</strong> <span class="dash">—</span> A Panoramic View of Human Experience for Physical Intelligence</h3>
-            
-            <p class="archive__item-excerpt" itemprop="description"><span lang="en">I led the collection of 10,000 hours of 360° video from over 1,000 participants. The dataset aligns narrated steps and hand–object interactions with body motion, camera trajectories and reconstructed scenes.</span><span lang="zh">主导构建覆盖逾 1,000 名参与者、10,000 小时的第一视角全景示范数据集，将口述步骤、手物交互与三维人体运动、相机轨迹及重建场景对齐。</span></p>
-            <div class="resources"><a class="action media-link" href="assets/ego360.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
-            <div hidden class="caption"><span lang="en">Explore a 360° laboratory demonstration, then compare synchronized body tracking and depth maps in homes, shops and factories.</span><span lang="zh">从实验室的全景操作示范，到家庭、商超与工厂中的人体骨架和深度图，展示第一视角全景数据的多种表达。</span></div>
           </div>
         </article>
         <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="dexfrontier" data-media="image">
@@ -171,8 +146,137 @@
             <div hidden class="caption"><span lang="en">Drag the divider to compare the blurred input with the recovered water droplets on HS-ERGB.</span><span lang="zh">拖动分隔线，比较 HS-ERGB 中水滴飞溅时的模糊输入与复原结果。</span></div>
           </div>
         </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="fapnet" data-media="image">
+          <a class="archive__item-teaser image" href="assets/fapnet.webp" aria-label="FAPNet · image"><img loading="lazy" src="assets/fapnet.webp" width="1840" height="584" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">CVPR Workshops 2024</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>FAPNet</strong> <span class="dash">—</span> An Effective Frequency Adaptive Point-Based Eye Tracker</h3>
+            <p class="authors"><strong>Xiaopeng Lin</strong>, Hongwei Ren, Bojun Cheng</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">Adapted the tracking rate to pupil speed and used an LSTM to link successive event clouds. Reached state-of-the-art accuracy on SEET with about 10% of PEPNet’s compute, independent of sensor resolution.</span><span lang="zh">依据瞳孔运动速度动态调整追踪频率，用跨样本 LSTM 建模相邻事件点云之间的时序关联。在 SEET 合成数据集上仅用 PEPNet 约 10% 的计算量实现领先精度，计算量不随传感器分辨率增长。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://doi.org/10.1109/CVPRW63382.2024.00588"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action media-link" href="assets/fapnet.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 4. FAPNet groups events and uses an LSTM to track pupil motion across samples.</span><span lang="zh">图 4　FAPNet 对事件点云分组采样，再用跨样本 LSTM 追踪瞳孔运动。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="intentvla" data-media="image">
+          <a class="archive__item-teaser image" href="assets/intentvla.webp" aria-label="IntentVLA · image"><img loading="lazy" src="assets/intentvla.webp" width="1880" height="688" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">EMNLP 2026 <b class="distinction">Oral</b></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>IntentVLA</strong> <span class="dash">—</span> Short-Horizon Intent Modeling for Aliased Robot Manipulation</h3>
+            <p class="authors">Shijie Lian<sup>*</sup>, Bin Yu<sup>*</sup>, <strong>Xiaopeng Lin</strong><sup>*</sup>, Zhaolong Shen<sup>*</sup>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">IntentVLA uses recent frames to distinguish similar scenes that call for different actions. On 12 AliasBench tasks, it achieved 45.8% success, compared with 28.1% for the best baseline that directly used past frames.</span><span lang="zh">将近期观测编码为短时意图，区分画面相似但下一步动作不同的操作阶段，减少连续动作片段间的冲突。在涵盖 12 项任务的 AliasBench 上，平均成功率达 45.8%，高于直接输入历史帧的最佳基线（28.1%）。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://aclanthology.org/2026.emnlp-main.230/"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/ZGC-EmbodyAI/IntentVLA"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action media-link" href="assets/intentvla.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 1. The same view of bread above a pan can mean putting it in or taking it out. Recent frames reveal the direction.</span><span lang="zh">图 1　面包悬在锅上方的同一画面，可能对应放入或取出。近期画面能帮助机器人判断动作方向。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="secnet" data-media="video">
+          <a class="archive__item-teaser video" href="assets/secnet.mp4" aria-label="SECNet · video"><img loading="lazy" src="assets/secnet.webp" width="1000" height="500" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:07</time></a>
+          <div class="details">
+            <div class="meta">ICML 2026 <b class="distinction">Oral</b></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>SECNet</strong> <span class="dash">—</span> Scalable Event Cloud Network for Event-based Classification</h3>
+            <p class="authors">Hongwei Ren<sup>*</sup>, Fei Ma<sup>*</sup>, <strong>Xiaopeng Lin</strong>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">SECNet groups events by polarity and extracts motion features in the frequency domain. Tests on 10 datasets show how it handles longer, higher-resolution streams at lower computational cost.</span><span lang="zh">在事件分组与采样中显式区分正负极性，利用傅里叶变换提取长事件序列的时空特征。SECNet 降低了处理高分辨率长序列的计算开销，并在 10 个事件视觉数据集上验证了分类性能。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://proceedings.mlr.press/v306/ren26j.html"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/rhwxmx/SECNet_ICML"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action" target="_blank" rel="noopener" href="assets/secnet-model.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">Architecture</span><span lang="zh">模型架构</span></a><a class="action media-link" href="assets/secnet.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">Two 3D human pose sequences from the SECNet project. Red and blue skeletons show the differences between joint trajectories.</span><span lang="zh">SECNet 项目中的两段三维人体姿态演示。红蓝骨架展示关节轨迹的差异。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="eventmamba" data-media="image">
+          <a class="archive__item-teaser image" href="assets/eventmamba.webp" aria-label="EventMamba · image"><img loading="lazy" src="assets/eventmamba.webp" width="2056" height="1156" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">IEEE TPAMI 2025</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>EventMamba</strong> <span class="dash">—</span> Rethinking Efficient and Effective Point-Based Networks for Event Camera Classification and Regression</h3>
+            <p class="authors">Hongwei Ren, Yue Zhou<sup>*</sup>, Jiadong Zhu<sup>*</sup>, <strong>Xiaopeng Lin</strong><sup>*</sup>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">Combined temporal pooling with Mamba state-space layers to model long sequences of asynchronous events. Led point-based models on six action datasets and beat frame-based baselines in relocalization and eye tracking.</span><span lang="zh">提出 EventMamba，直接处理异步事件点云，通过分层时序聚合与状态空间模型捕捉长程运动信息。在 6 个动作识别数据集上领先其他点云方法，位姿重定位和眼动追踪精度均超过所比较的帧式方法。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://doi.org/10.1109/TPAMI.2025.3556561"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/rhwxmx/EventMamba"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action media-link" href="assets/eventmamba.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 3. EventMamba processes an event cloud through successive spatial and temporal layers for classification and regression.</span><span lang="zh">图 3　EventMamba 逐层聚合事件点云的空间和时间特征，用于分类与回归。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="clif" data-media="image">
+          <a class="archive__item-teaser image" href="assets/clif.webp" aria-label="CLIF · image"><img loading="lazy" src="assets/clif.webp" width="1616" height="1080" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">ICML 2024</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>CLIF</strong> <span class="dash">—</span> Complementary Leaky Integrate-and-Fire Neuron for Spiking Neural Networks</h3>
+            <p class="authors">Yulong Huang<sup>*</sup>, <strong>Xiaopeng Lin</strong><sup>*</sup>, Hongwei Ren, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">Introduced a complementary membrane potential to carry gradients across time steps after a spike resets the neuron. Achieved 96.69% accuracy on CIFAR-10 with an eight-step spiking ResNet-18 and data augmentation.</span><span lang="zh">针对脉冲重置导致的时序梯度衰减，引入互补膜电位，为跨时间步的反向传播提供额外路径。采用数据增强时，基于 CLIF 的脉冲 ResNet-18 在 8 个时间步下的 CIFAR-10 准确率达 96.69%。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://proceedings.mlr.press/v235/huang24n.html"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/HuuYuLong/Complementary-LIF"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action media-link" href="assets/clif.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 1. The red arrows trace the additional paths that carry gradients through time in a CLIF neuron.</span><span lang="zh">图 1　红色箭头标出了 CLIF 神经元新增的跨时间步梯度传播路径。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="langforce" data-media="video">
+          <a class="archive__item-teaser video" href="assets/langforce.mp4" aria-label="LangForce · video"><img loading="lazy" src="assets/langforce.webp" width="506" height="450" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time>0:07</time></a>
+          <div class="details">
+            <div class="meta">ICML 2026</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>LangForce</strong> <span class="dash">—</span> Bayesian Decomposition of Vision Language Action Models via Latent Action Queries</h3>
+            <p class="authors">Shijie Lian<sup>*</sup>, Bin Yu<sup>*</sup>, <strong>Xiaopeng Lin</strong><sup>*</sup>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">Used latent action queries to separate a vision-only action prior from a language-conditioned posterior. Rewarding actions that reflected the instruction improved out-of-distribution results on SimplerEnv by 11.3%.</span><span lang="zh">用潜在动作查询分别估计纯视觉动作先验与语言条件后验，量化指令对动作选择的影响。最大化指令与动作的条件逐点互信息，减少对视觉捷径的依赖，在 SimplerEnv 分布外测试中提升 11.3%。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://proceedings.mlr.press/v306/lian26d.html"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/ZGC-EmbodyAI/LangForce"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action" target="_blank" rel="noopener" href="assets/langforce-model.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">Architecture</span><span lang="zh">模型架构</span></a><a class="action media-link" href="assets/langforce.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">Two real-robot trials of the same instruction. The robot picks out the carrot and puts it in the brown basket.</span><span lang="zh">两次真机测试中，机器人都需要按照指令从多种蔬菜中选出胡萝卜并放入棕色篮子。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="spikepoint" data-media="image">
+          <a class="archive__item-teaser image" href="assets/spikepoint.webp" aria-label="SpikePoint · image"><img loading="lazy" src="assets/spikepoint.webp" width="1552" height="696" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">ICLR 2024 <b class="distinction">Spotlight</b></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>SpikePoint</strong> <span class="dash">—</span> An Efficient Point-based Spiking Neural Network for Event Cameras Action Recognition</h3>
+            <p class="authors">Hongwei Ren, Yue Zhou, <strong>Xiaopeng Lin</strong>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">Designed a single-stage spiking network to extract local and global motion features directly from sparse event clouds. With 16 time steps, SpikePoint led spiking networks on four action recognition datasets and all methods on three.</span><span lang="zh">设计单阶段脉冲神经网络，直接从稀疏事件点云中提取局部运动与全局动作特征，无需将事件转换为图像帧。仅用 16 个时间步，在 4 个动作识别数据集上领先其他脉冲网络，其中 3 个数据集的准确率在所有对比方法中最高。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/75f1a165c7561e028c41d42fa6286a76-Abstract-Conference.html"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action media-link" href="assets/spikepoint.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 1. SpikePoint extracts local and global features from grouped event points in a single stage.</span><span lang="zh">图 1　SpikePoint 对事件点分组，在单阶段网络中提取局部和全局特征。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="paper" id="twinbrainvla" data-media="image">
+          <a class="archive__item-teaser image" href="assets/twinbrainvla.webp" aria-label="TwinBrainVLA · image"><img loading="lazy" src="assets/twinbrainvla.webp" width="1804" height="560" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">Findings of EMNLP 2026</div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>TwinBrainVLA</strong> <span class="dash">—</span> Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers</h3>
+            <p class="authors">Bin Yu<sup>*</sup>, Shijie Lian<sup>*</sup>, <strong>Xiaopeng Lin</strong><sup>*</sup>, Zhaolong Shen<sup>*</sup>, et al.</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">Kept the VLM frozen and trained a control stream to query its keys and values at each Transformer layer. Improved SimplerEnv performance by 14.3% and achieved 2.7× the baseline score on novel real-robot instructions.</span><span lang="zh">冻结通用视觉语言模型，让控制分支逐层读取其键值表示，在训练动作策略时保留通用语义知识。在 SimplerEnv 上的任务表现提升 14.3%，真机对新指令的泛化表现达到基线的 2.7 倍。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://aclanthology.org/2026.findings-emnlp.217/"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/ZGC-EmbodyAI/TwinBrainVLA"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action media-link" href="assets/twinbrainvla.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 4. A trainable control stream reads representations from a frozen vision–language model at each layer.</span><span lang="zh">图 4　控制分支逐层读取冻结视觉语言模型的表征，将通用语义用于动作预测。</span></div>
+          </div>
+        </article>
       </div>
       <p class="credit"><span lang="en">* Equal contribution</span><span lang="zh">* 共同第一作者</span></p>
+    </section>
+    <section id="projects" class="archive" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title" class="page__title"><span lang="en">Projects</span><span lang="zh">参与项目</span></h2>
+        <span class="count">03</span>
+      </div>
+      <div id="projects-items">
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="freedex" data-media="video">
+          <a class="archive__item-teaser video" href="assets/freedex.mp4" aria-label="FreeDex · video"><img loading="lazy" src="assets/freedex.webp" width="1280" height="720" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time datetime="PT2M11.12S">2:11</time></a>
+          <div class="details">
+            <div class="meta">DeepCybo <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>FreeDex</strong> <span class="dash">—</span> <span lang="en">Wearable-free teleoperation with a single event camera</span><span lang="zh">单目事件相机驱动的无穿戴遥操作</span></h3>
+            
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">I led the development of a wearable-free system that tracks the upper body and both hands with one high-speed event camera. Its ultra-low latency lets an operator pick up a pill with tweezers in real time.</span><span lang="zh">主导研发基于单目高速事件相机的无穿戴遥操作系统，捕捉上半身和双手动作。以极低延迟驱动 60 自由度人形机器人，实时完成用镊子夹取药片等精细操作。</span></p>
+            <div class="resources"><a class="action press" href="https://h.xinhuaxmt.com/vh512/share/13399709?docid=13399709&amp;newstype=1001&amp;d=1352951&amp;channel=weixin" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-external"/></svg><span lang="en">Xinhua coverage</span><span lang="zh">新华社客户端报道</span></a><a class="action media-link" href="assets/freedex.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">A single event camera tracks the operator’s hands and upper body as the robot handles lab equipment and arranges flowers.</span><span lang="zh">单目事件相机捕捉操作者的双手和上半身动作，实时驱动机器人操作实验器材、插花。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="ego360" data-media="video">
+          <a class="archive__item-teaser video" href="assets/ego360.mp4" aria-label="Ego360 · video"><img loading="lazy" src="assets/ego360.webp" width="1600" height="900" alt=""><b class="play"><svg aria-hidden="true"><use href="#i-play"/></svg></b><time datetime="PT1M29.6S">1:29</time></a>
+          <div class="details">
+            <div class="meta">DeepCybo <i></i> <span lang="en">Project Lead</span><span lang="zh">项目第一负责人</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>Ego360</strong> <span class="dash">—</span> A Panoramic View of Human Experience for Physical Intelligence</h3>
+            
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">I led the collection of 10,000 hours of 360° video from over 1,000 participants. The dataset aligns narrated steps and hand–object interactions with body motion, camera trajectories and reconstructed scenes.</span><span lang="zh">主导构建覆盖逾 1,000 名参与者、10,000 小时的第一视角全景示范数据集，将口述步骤、手物交互与三维人体运动、相机轨迹及重建场景对齐。</span></p>
+            <div class="resources"><a class="action media-link" href="assets/ego360.mp4"><svg aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Play demo</span><span lang="zh">播放演示</span></a></div>
+            <div hidden class="caption"><span lang="en">Explore a 360° laboratory demonstration, then compare synchronized body tracking and depth maps in homes, shops and factories.</span><span lang="zh">从实验室的全景操作示范，到家庭、商超与工厂中的人体骨架和深度图，展示第一视角全景数据的多种表达。</span></div>
+          </div>
+        </article>
+        <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork" data-type="project" id="physbrain15" data-media="image">
+          <a class="archive__item-teaser image" href="assets/physbrain15.webp" aria-label="PhysBrain 1.5 · image"><img loading="lazy" src="assets/physbrain15.webp" width="1916" height="692" alt=""><b class="expand"><svg aria-hidden="true"><use href="#i-expand"/></svg></b></a>
+          <div class="details">
+            <div class="meta">DeepCybo <i></i> <span lang="en">Team project</span><span lang="zh">团队项目</span></div>
+            <h3 class="archive__item-title" itemprop="headline"><strong>PhysBrain 1.5</strong> <span class="dash">—</span> From Vision-Language Models to Physical Foundation Models</h3>
+            <p class="authors">DeepCybo Team</p>
+            <p class="archive__item-excerpt" itemprop="description"><span lang="en">PhysBrain 1.5 learns from human videos to answer questions, generate end-effector trajectories and predict future scenes. The 8B model averaged 72.5 across 28 benchmarks and led open models on 14.</span><span lang="zh">以人类交互视频预训练，将语言回答、末端运动和未来场景编码为离散序列，统一建模理解、动作与预测。8B 模型在 28 项具身理解基准上平均得分 72.5，其中 14 项取得开源模型最佳成绩。</span></p>
+            <div class="resources"><a class="action" target="_blank" rel="noopener" href="https://arxiv.org/abs/2609.14973"><svg aria-hidden="true"><use href="#i-doc"/></svg><span lang="en">Paper</span><span lang="zh">论文</span></a><a class="action" target="_blank" rel="noopener" href="https://deepcybo-physai.github.io/PhysBrain-1.5/"><svg aria-hidden="true"><use href="#i-world"/></svg><span lang="en">Project</span><span lang="zh">项目主页</span></a><a class="action" target="_blank" rel="noopener" href="https://huggingface.co/spaces/DeepCybo/physbrain1-5-8b-demo"><svg aria-hidden="true"><use href="#i-external"/></svg><span lang="en">Live demo</span><span lang="zh">在线体验</span></a><a class="action" target="_blank" rel="noopener" href="https://github.com/DeepCybo-PhysAI/PhysBrain-1.5"><svg aria-hidden="true"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh">代码</span></a><a class="action media-link" href="assets/physbrain15.webp"><svg aria-hidden="true"><use href="#i-expand"/></svg><span lang="en">View figure</span><span lang="zh">查看大图</span></a></div>
+            <div hidden class="caption"><span lang="en">Figure 2. A shared model predicts language, end-effector motion and future observations.</span><span lang="zh">图 2　统一模型根据观测和指令，生成语言回答、末端轨迹和未来场景。</span></div>
+          </div>
+        </article>
+      </div>
     </section>
     <section id="experience" class="lower">
       <h2><span lang="en">Experience</span><span lang="zh">个人经历</span></h2>

@@ -8,7 +8,7 @@ I study how robots learn dexterous skills from human demonstrations. My research
 
 Open `index.html` locally. To preview with a local server, run `python3 -m http.server 8192 --bind 127.0.0.1` from the project directory and open `http://127.0.0.1:8192`. No build, CDN or analytics service is required.
 
-The homepage includes English and Chinese text, five video demos, Figure 1 from DexFrontier, two interactive image comparisons and a travel map. Edit the profile and individual research entries in `index.html`, the layout in `styles.css` and the interactions in `site.js`.
+The homepage includes English and Chinese text, 14 selected papers and three projects with video demos, paper figures, two interactive image comparisons and a travel map. Edit the profile and individual research entries in `index.html`, the layout in `styles.css` and the interactions in `site.js`.
 
 ## Travel map
 

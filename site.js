@@ -10,7 +10,6 @@
   const close = one('#close');
   const stage = one('#stage');
   const works = all('.archive__item');
-  const tabs = all('.filters button');
   const anchors = all('#site-nav a');
   const sections = anchors.map(a => one(a.hash));
   const zh = () => root.lang === 'zh';
@@ -22,7 +21,6 @@
     label(close, 'Close', '关闭');
     label(menu, 'Menu', '菜单');
     label(nav, 'Main', '主导航');
-    label(one('.filters'), 'Filter research', '筛选成果');
     label(one('.cv'), 'Bilingual CV (PDF)', '中英文简历（PDF）');
     one('.author__avatar img').alt = zh() ? '傍晚海边的林晓鹏' : 'Xiaopeng Lin by the sea at dusk';
     one('#map-world').alt = zh() ? '旅行足迹，点亮中国、美国、日本、韩国，标出夏威夷' : 'Places visited in China, the United States including Hawaii, Japan and South Korea';
@@ -66,15 +64,6 @@
   }
   window.addEventListener('scroll', follow, { passive: true });
   window.addEventListener('resize', follow);
-  for (const button of tabs) {
-    button.addEventListener('click', () => {
-      tabs.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
-      const filter = button.dataset.kind;
-      works.forEach(card => { card.hidden = filter !== 'all' && card.dataset.type !== filter; });
-      one('.credit').hidden = filter === 'project';
-      follow();
-    });
-  }
   function compare(article, title) {
     const wipe = document.createElement('div');
     wipe.className = 'wipe';
