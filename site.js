@@ -65,6 +65,46 @@
   }
   window.addEventListener('scroll', follow, { passive: true });
   window.addEventListener('resize', follow);
+  // Keep the first frame and the full video link available if autoplay is blocked.
+  const previews = new Map();
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  function syncPreviews() {
+    for (const [link, item] of previews) {
+      if (!item.visible || document.hidden || dialog.open || reducedMotion.matches) {
+        if (item.video) item.video.pause();
+        continue;
+      }
+      if (!item.video) {
+        const video = document.createElement('video');
+        video.muted = video.defaultMuted = true;
+        video.playsInline = video.loop = true;
+        video.setAttribute('aria-hidden', 'true');
+        video.poster = one('img', link).src;
+        video.src = link.href.replace(/\.mp4$/, '-preview.mp4');
+        video.addEventListener('playing', () => { video.hidden = false; });
+        video.addEventListener('error', () => { video.hidden = true; });
+        video.hidden = true;
+        one('img', link).after(video);
+        item.video = video;
+      }
+      if (item.video.paused) item.video.play().catch(() => {});
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        previews.get(entry.target).visible = entry.isIntersecting && entry.intersectionRatio >= 0.15;
+      }
+      syncPreviews();
+    }, { threshold: 0.15 });
+    for (const link of all('.archive__item-teaser.video')) {
+      previews.set(link, { visible: false, video: null });
+      observer.observe(link);
+    }
+    document.addEventListener('visibilitychange', syncPreviews);
+    reducedMotion.addEventListener('change', syncPreviews);
+    dialog.addEventListener('close', syncPreviews);
+  }
   function compare(article, title) {
     const wipe = document.createElement('div');
     wipe.className = 'wipe';
@@ -119,6 +159,7 @@
       stage.append(player);
     }
     dialog.showModal();
+    syncPreviews();
     if (player) player.play().catch(() => {});
   }
   if (typeof dialog.showModal === 'function') {
