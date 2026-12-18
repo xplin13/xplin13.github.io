@@ -238,8 +238,6 @@ html[lang=zh] .meta,html[lang=zh] .lower h3{letter-spacing:.055em}
 .count{font-size:14px;font-weight:550;color:var(--muted);font-variant-numeric:tabular-nums}
 .distinction{display:inline-block;letter-spacing:.06em;background:#f6e7de;color:#943519;padding:2px 7px;margin-left:6px;border-radius:4px;font-size:11.5px;font-weight:750}
 #projects{padding:22px 0 12px}
-#secnet .archive__item-teaser img,#langforce .archive__item-teaser img{object-fit:contain;background:#fff}
-#langforce .archive__item-teaser img{background:#171b1d}
 #stage:has(>img){background:white}
 @media(max-width:760px){
  .visible-links{gap:6px 18px;flex-wrap:wrap}
