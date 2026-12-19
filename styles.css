@@ -76,12 +76,25 @@ h2{font-size:clamp(34px,3.1vw,43px);line-height:1.12;letter-spacing:-.045em}
 .archive__item-teaser.image{background:#fff}
 .archive__item-teaser.image img{object-fit:contain}
 #humanoid img{object-fit:cover}
-.archive__item-teaser .input{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
-.archive__item-teaser.compare:before{content:"";position:absolute;height:100%;width:2px;left:50%;background:#fff;z-index:2}
-.archive__item-teaser.compare:hover img{transform:scale(1.025)}
+@property --split {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+@keyframes deblur-sweep {
+  0%,100%{--split:9%}
+  50%{--split:91%}
+}
+.archive__item-teaser.compare{--split:50%}
+@media(prefers-reduced-motion:no-preference){
+  .archive__item-teaser.compare{animation:deblur-sweep 6s ease-in-out -1.5s infinite paused}
+  .archive__item-teaser.compare.is-sweeping{animation-play-state:running}
+}
+.archive__item-teaser .input{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.archive__item-teaser.compare:before{content:"";position:absolute;height:100%;width:2px;left:var(--split);transform:translateX(-50%);background:#fff;z-index:2}
 .archive__item-teaser b{position:absolute;bottom:12px;left:12px;display:grid;place-items:center;width:34px;height:34px;background:#111a21cc;backdrop-filter:blur(6px);border:1px solid #ffffff54;border-radius:50%;color:white;transition:background .2s;z-index:3}
 .archive__item-teaser:hover b{background:var(--accent)}
-.archive__item-teaser b.compare{left:50%;bottom:50%;transform:translate(-50%,50%);background:#fff;color:var(--ink);box-shadow:0 1px 6px #0002}
+.archive__item-teaser b.compare{left:var(--split);bottom:50%;transform:translate(-50%,50%);background:#fff;color:var(--ink);box-shadow:0 1px 6px #0002}
 .play svg,.expand svg{width:16px;height:16px}
 .archive__item-teaser time{position:absolute;bottom:15px;right:13px;font-size:11px;line-height:1;font-weight:560;background:#0c141ccb;padding:5px 7px;color:#fff;border-radius:4px;font-variant-numeric:tabular-nums}
 .meta,.lower h3{font-size:11.8px;line-height:1.5;font-weight:680;text-transform:uppercase;letter-spacing:.092em;color:var(--accent)}

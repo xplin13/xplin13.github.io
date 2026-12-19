@@ -70,7 +70,12 @@
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   function syncPreviews() {
     for (const [link, item] of previews) {
-      if (!item.visible || document.hidden || dialog.open || reducedMotion.matches) {
+      const active = item.visible && !document.hidden && !dialog.open && !reducedMotion.matches;
+      if (link.classList.contains('compare')) {
+        link.classList.toggle('is-sweeping', active);
+        continue;
+      }
+      if (!active) {
         if (item.video) item.video.pause();
         continue;
       }
@@ -97,7 +102,7 @@
       }
       syncPreviews();
     }, { threshold: 0.15 });
-    for (const link of all('.archive__item-teaser.video')) {
+    for (const link of all('.archive__item-teaser.video, .archive__item-teaser.compare')) {
       previews.set(link, { visible: false, video: null });
       observer.observe(link);
     }
